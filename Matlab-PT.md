@@ -69,4 +69,4 @@ Há bastantes pessoas que podem parecer um bocado hipocondriacas, no sentido que
 
 ![Symptoms Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/SymptomsPlots.png)
 
-Do gráfico parece que no primeiro mês de pandemia houve um bocado de confusão em relação aos sintomas, talvez porque a população não estava muito informada sobre a doença, ou os dados nao estavam a ser guardados com a frequencia ou seriedade que foram a partir de Abril de 2020.
+Do gráfico parece que no primeiro mês de pandemia houve um bocado de confusão em relação aos sintomas, talvez porque a população não estava muito informada sobre a doença, ou os dados nao estavam a ser guardados com a frequencia ou seriedade que foram a partir de Abril de 2020 até Agosto de 2020. A partir de Agosta de 2020 não há dados na tabela referentes aos sintomas.
