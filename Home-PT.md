@@ -25,10 +25,10 @@ Os seguintes ficheiros foram obtidos no dia 11/03/2021 de https://github.com/dss
 
 Os scripts de Matlab começam no ficheiro matlab.m, onde chama funções especificas para gerar as figuras desejadas.
 As funções atuais são:
-1. Region Plots - Desenha o gráfico do numero de casos confirmados por região ao longo do tempo da pandemia. Mais informação [aqui](Matlab#Region-Plots).
-1. Sex Plots - Desenha o gráfico do numero de casos confirmados por sexo ao longo do tempo da pandemia. Mais informação [aqui](Matlab#Sex-Plots)
-1. Age Plots - Desenha o gráfico do numero de casos confirmados por faixa etária e idade ao longo do tempo da pandemia. Mais informação [aqui](Matlab#Age-Plots)
-1. Sintoms Plots - Desenha o gráfico do numero de casos confirmados que reportaram um certo sintoma ao longo do tempo da pandemia. Mais informação [aqui](Matlab#Sintoms-Plots)
+1. Region Plots - Desenha o gráfico do numero de casos confirmados por região ao longo do tempo da pandemia. Mais informação [aqui](Matlab-PT#Region-Plots).
+1. Sex Plots - Desenha o gráfico do numero de casos confirmados por sexo ao longo do tempo da pandemia. Mais informação [aqui](Matlab-PT#Sex-Plots)
+1. Age Plots - Desenha o gráfico do numero de casos confirmados por faixa etária e idade ao longo do tempo da pandemia. Mais informação [aqui](Matlab-PT#Age-Plots)
+1. Sintoms Plots - Desenha o gráfico do numero de casos confirmados que reportaram um certo sintoma ao longo do tempo da pandemia. Mais informação [aqui](Matlab-PT#Symptoms-Plots)
 
 
 ## Python 
