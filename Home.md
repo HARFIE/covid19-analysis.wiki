@@ -25,12 +25,11 @@ The following files were retrieved from https://github.com/dssg-pt/covid19pt-dat
 
 The matlab scripts start in the matlab.m file, where it calls specific functions to generate the desired figure.
 The current available functions are:
-1. Region Plots - Plots the number covid confirmed cases per Region
-1. Sex Plots - Plots the number covid confirmed cases in each sex.
-1. Age Plots - Plots the number covid confirmed cases in each age decade and sex.
-1. Sintoms Plots - Plots the number covid confirmed cases in each age decade and sex.
+1. Region Plots - Plots the number covid confirmed cases per Region. More info [here](Matlab#Region-Plots).
+1. Sex Plots - Plots the number covid confirmed cases in each sex. More info [here](Matlab#Sex-Plots)
+1. Age Plots - Plots the number covid confirmed cases in each age decade and sex. More info [here](Matlab#Age-Plots)
+1. Sintoms Plots - Plots the number covid confirmed cases in each age decade and sex. More info [here](Matlab#Sintoms-Plots)
 
-For more information about each of the Functions please refeer to 
 
 ## Python 
 
