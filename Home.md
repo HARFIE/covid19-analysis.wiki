@@ -1,5 +1,7 @@
 # Welcome to the covid19-analysis wiki!
 
+Portuguese Version [here](Home-PT).
+
 ## Data Files
 The following files were retrieved from https://github.com/dssg-pt/covid19pt-data on 11/03/2021:
 1. data.csv
@@ -28,7 +30,7 @@ The current available functions are:
 1. Region Plots - Plots the number covid confirmed cases per Region. More info [here](Matlab#Region-Plots).
 1. Sex Plots - Plots the number covid confirmed cases in each sex. More info [here](Matlab#Sex-Plots)
 1. Age Plots - Plots the number covid confirmed cases in each age decade and sex. More info [here](Matlab#Age-Plots)
-1. Sintoms Plots - Plots the number covid confirmed cases in each age decade and sex. More info [here](Matlab#Sintoms-Plots)
+1. Symptoms Plots - Plots the number covid pacients that report a certain symptom. More info [here](Matlab#Symptoms-Plots)
 
 
 ## Python 
