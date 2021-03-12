@@ -35,7 +35,7 @@ The Sex Plots are shown to check if either the males of females were catching mo
 ![Sex Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/SexPlots.png)
 
 ## Nominal Modality
-Similar to [Region Plots](##Nominal-Modality), it's shown on the left a plot representing the confirmed cases for male and female individuals along the time of the pandemic.
+Similar to [Region Plots](#Region-Plots##Nominal-Modality), it's shown on the left a plot representing the confirmed cases for male and female individuals along the time of the pandemic.
 
 From this graph we conclude that the females are currently more infected with Covid-19.
 
@@ -46,9 +46,13 @@ Accordingly to the graph is confirmed that the females are currently more infect
 
 
 # Age Plots
-The Age Plots are shown to evaluate wich age group is more common to have confirmed cases. The data in _data.csv_ is discriminated not only by age group but also by sex. This figure has 2
+The Age Plots are shown to evaluate wich age group is more common to have confirmed cases. The data in _data.csv_ is discriminated not only by age group but also by sex. This figure has 2 modalities, 1) _Relative_ Modality and 2) _Nominal_ Modality.
 
 ![Age Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/AgePlots.png)
+
+## Nominal Modality 
+
+##
 
 # Sintoms Plots
 
