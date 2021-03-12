@@ -1,7 +1,7 @@
 # Welcome to the covid19-analysis wiki!
 
 ## Data Files
-The following files were retrieved from https://github.com/dssg-pt/covid19pt-data:
+The following files were retrieved from https://github.com/dssg-pt/covid19pt-data on 10/03/2021:
 1. data.csv
 1. data_concelhos.csv **(coming soon)**
 1. data_concelhos_14dias.csv **(coming soon)**
