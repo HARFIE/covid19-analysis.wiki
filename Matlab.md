@@ -1,3 +1,5 @@
+Portuguese Version [here](Matlab-PT).
+
 # Introduction
 
 Each of the functions receive as input a Table, a list of the column names of the Table, and a figure number, although some of the functions might receive adicional inputs.
