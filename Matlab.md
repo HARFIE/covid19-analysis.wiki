@@ -21,20 +21,35 @@ As mentioned in [Home Page](Home#Data-Files) the population number in each regio
 
 In the new graph we can now see that Lisboa Veja and Tejo region has higher percentage of cases than in the North Region.
 
-## Obit Modality
+## Obit Relative Modality
 This modality shows the percentage evolution of the deaths of confirmed covid pacients.
 The Figure shows that the most relative mortality is present in the Alentejo and Center Region, although, from the Nominal and Relative modality, we see that those regions have low confirmed cases, which tells us that in that region although there are very few cases those are the most deadly.
 
-## Cure Modality
+## Cure Relative Modality
 This modality is not very relyable, since most of the data in the table is filled with NaNs, however it's prepared to to show as a permilage of cured cases with respect to the confirmed cases.
 
 
 # Sex Plots
 The Sex Plots are shown to check if either the males of females were catching more or less Covid than the opposite sex. It's composed by two modalities 1) _Relative_ Modality and 2) _Nominal_ Modality
 
+![Sex Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/SexPlots.png)
 
+## Nominal Modality
+Similar to [Region Plots](##Nominal-Modality), it's shown on the left a plot representing the confirmed cases for male and female individuals along the time of the pandemic.
+
+From this graph we conclude that the females are currently more infected with Covid-19.
+
+## Relative Modality
+Similar to [Region Plots](##Relative-Modality), we thought that it probably there were different numbers of females and males, however we didn't know how significant was that difference, so a plot with the percentage of the confirmed cases per total individuals of each sex was generated on the right.
+
+Accordingly to the graph is confirmed that the females are currently more infected with Covid-19, although it's not by far and we consider the difference insignificant.
 
 
 # Age Plots
+The Age Plots are shown to evaluate wich age group is more common to have confirmed cases. The data in _data.csv_ is discriminated not only by age group but also by sex. This figure has 2
+
+![Age Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/AgePlots.png)
 
 # Sintoms Plots
+
+![Sintoms Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/SintomsPlots.png)
