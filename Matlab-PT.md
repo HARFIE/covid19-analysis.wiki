@@ -1,3 +1,5 @@
+Versão em Inglês [aqui](Matlab).
+
 # Introdução
 
 Cada uma das funções recebe como input uma Tabela, uma lista com o nome de cada coluna na Tabela e um numero de figura, no entanto algumas funções podem receber inputs adicionais.
