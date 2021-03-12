@@ -17,7 +17,7 @@ Where we can see that the North (arsnorte) has the highest number of confirmed c
 ## Relative Modality
 The Relative modality was born due to the conclusions extracted from the Nominal modality, although the North has the highest number of confirmed cases it's also one region with the most population, so instead of showing a plot with the flat numbers of the confirmed cases, the percentage of the population confirmed cases are used in the plot. 
 
-As mentioned in ![Home Page](Home) the population number in each region is obtained from census 2011.
+As mentioned in [Home Page](Home) the population number in each region is obtained from census 2011.
 
 In the new graph we can now see that Lisboa Veja and Tejo region has higher percentage of cases than in the North Region.
 
