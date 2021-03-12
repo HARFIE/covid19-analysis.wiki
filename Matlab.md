@@ -10,22 +10,22 @@ The Region Plots have 4 plots in a square grid, where the first on the left repr
 
 ![Region Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/RegionPlots.png)
 
-## Nominal Modality
+## Nominal Modality-RP
 The Nominal modality is a raw representation of the _data.csv_ confirmed cases column per time. 
 Where we can see that the North (arsnorte) has the highest number of confirmed cases.
 
-## Relative Modality
+## Relative Modality-RP
 The Relative modality was born due to the conclusions extracted from the Nominal modality, although the North has the highest number of confirmed cases it's also one region with the most population, so instead of showing a plot with the flat numbers of the confirmed cases, the percentage of the population confirmed cases are used in the plot. 
 
 As mentioned in [Home Page](Home#Data-Files) the population number in each region is obtained from census 2011.
 
 In the new graph we can now see that Lisboa Veja and Tejo region has higher percentage of cases than in the North Region.
 
-## Obit Relative Modality
+## Obit Relative Modality-RP
 This modality shows the percentage evolution of the deaths of confirmed covid pacients.
 The Figure shows that the most relative mortality is present in the Alentejo and Center Region, although, from the Nominal and Relative modality, we see that those regions have low confirmed cases, which tells us that in that region although there are very few cases those are the most deadly.
 
-## Cure Relative Modality
+## Cure Relative Modality-RP
 This modality is not very relyable, since most of the data in the table is filled with NaNs, however it's prepared to to show as a permilage of cured cases with respect to the confirmed cases.
 
 
@@ -34,13 +34,13 @@ The Sex Plots are shown to check if either the males of females were catching mo
 
 ![Sex Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/SexPlots.png)
 
-## Nominal Modality
-Similar to [Region Plots](#Region-Plots##Nominal-Modality), it's shown on the left a plot representing the confirmed cases for male and female individuals along the time of the pandemic.
+## Nominal Modality-SP
+Similar to [Region Plots](##Nominal-Modality-RP), it's shown on the left a plot representing the confirmed cases for male and female individuals along the time of the pandemic.
 
 From this graph we conclude that the females are currently more infected with Covid-19.
 
-## Relative Modality
-Similar to [Region Plots](##Relative-Modality), we thought that it probably there were different numbers of females and males, however we didn't know how significant was that difference, so a plot with the percentage of the confirmed cases per total individuals of each sex was generated on the right.
+## Relative Modality-SP
+Similar to [Region Plots](##Relative-Modality-RP), we thought that it probably there were different numbers of females and males, however we didn't know how significant was that difference, so a plot with the percentage of the confirmed cases per total individuals of each sex was generated on the right.
 
 Accordingly to the graph is confirmed that the females are currently more infected with Covid-19, although it's not by far and we consider the difference insignificant.
 
@@ -50,10 +50,21 @@ The Age Plots are shown to evaluate wich age group is more common to have confir
 
 ![Age Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/AgePlots.png)
 
-## Nominal Modality 
+## Nominal Modality-AP
+Similar to [Region Plots](##Nominal-Modality-RP), it's shown on the left a plot representing the confirmed cases for each age group and sex of the individuals along the time of the pandemic.
 
-##
+We only show the highest 6 lines, and we can see that in this grah the group with the highest confirmed cases are the females between 40-49, followed by females between 50-59 and finnaly followed by females from to 20-29, and interestingly the males from 20-29 have closer confirmed cases to the females from the same age group, than the males from 80+ to the females from the same age group, that might be due to the different total number of people with 80+ between female and male, and the similarities between both sexes in younger age groups.
 
-# Sintoms Plots
+## Relative Modality-AP 
+Similar to [Region Plots](##Relative-Modality-RP), we represent the previous plot as a percentage of each group confirmed cases. We have to make notice that the source we retrieve the total number of person in each group only had the age group discriminated until 75 and the rest is grouped as 75+, furthermore the age group step is 5 years instead of 10. Due to this reason the number of people from 70-79 and 80+ are not a 100% reliable number as it's an estimated number, to achieve it, we picked the total number of people 75+ divide it by two and assigned one half to the age group between 70-79(summing up with the number of people from the source age group between 70-75), and the other half to the age group 80+.
 
-![Sintoms Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/SintomsPlots.png)
+This being said, from the graph we conclude that the age group more affected by covid19 are the oldest groups, as expected and confirmed by the news even though those groups are the ones that are not 100% reliable, and for the rest of the groups, thay all have similar percentages of confirmed cases.
+It's noticeable the discrepancy between the females and males with 80+ years old of about 5%.
+
+
+# Symptoms Plots
+There are a lot of people that might seem a little hypochondriac, in the sense that any symptom drives them crazy. Since we have the data of the sympthoms reported by Covid pacients, we decided to analyse how preocupied we must be with each of the symptoms.
+
+![Symptoms Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/SymptomsPlots.png)
+
+From the graph, it seems that in the beggining of the pandemic there was a bit of confusion towards the symptoms, probably because the populations wasn't very informed about the desease, or the data wasn't being saved as often or as seriuously as it was since April 2020 till the present day.
