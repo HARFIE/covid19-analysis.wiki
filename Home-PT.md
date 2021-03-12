@@ -1,5 +1,7 @@
 # Welcome to the covid19-analysis wiki!
 
+Versão em Inglês [aqui](Home).
+
 ## Ficheiro de Dados
 Os seguintes ficheiros foram obtidos no dia 11/03/2021 de https://github.com/dssg-pt/covid19pt-data:
 1. data.csv
