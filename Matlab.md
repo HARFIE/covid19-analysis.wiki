@@ -25,7 +25,7 @@ In the new graph we can now see that Lisboa Veja and Tejo region has higher perc
 
 ## Obit Relative Modality-RP
 This modality shows the percentage evolution of the deaths of confirmed covid pacients.
-The Figure shows that the most relative mortality is present in the Alentejo and Center Region, although, from the Nominal and Relative modality, we see that those regions have low confirmed cases, which tells us that in that region although there are very few cases those are the most deadly.
+The Figure shows that the most relative mortality is currently present in the Alentejo and Center Region, although, from the Nominal and Relative modality, we see that those regions have low confirmed cases, which tells us that in that region although there are very few cases those are the most deadly, but not with a big disparity in comparison to the initial mortality in the North. Nonetheless, the overall behaviour is the mortality droping.
 
 ## Cure Relative Modality-RP
 This modality is not very relyable, since most of the data in the table is filled with NaNs, however it's prepared to to show as a permilage of cured cases with respect to the confirmed cases.
