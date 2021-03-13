@@ -32,7 +32,7 @@ This modality is not very relyable, since most of the data in the table is fille
 
 
 # Sex Plots
-The Sex Plots are shown to check if either the males of females were catching more or less Covid than the opposite sex. It's composed by two modalities 1) _Relative_ Modality and 2) _Nominal_ Modality
+The Sex Plots are shown to check if either the males of females were catching more or less Covid than the opposite sex. It's composed by three modalities 1) _Relative_ Modality, 2) _Nominal_ Modality and 3) _ObitRelative_ Modality
 
 ![Sex Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/SexPlots.png)
 
@@ -46,9 +46,13 @@ Similar to [Region Plots](##Relative-Modality-RP), we thought that it probably t
 
 Accordingly to the graph is confirmed that the females are currently more infected with Covid-19, although it's not by far and we consider the difference insignificant.
 
+## Obit Relative Modality-SP
+Similar to [Region Plots](##Obit-Relative-Modality-RP), we plot the obit percentage of the confirmed cases for both sexes, where in the begining the females had a higher relative mortality difference than males in comparison to the most recent difference.
+Nonetheless the overall behaviour is the drop of the mortality.
+
 
 # Age Plots
-The Age Plots are shown to evaluate wich age group is more common to have confirmed cases. The data in _data.csv_ is discriminated not only by age group but also by sex. This figure has 2 modalities, 1) _Relative_ Modality and 2) _Nominal_ Modality.
+The Age Plots are shown to evaluate wich age group is more common to have confirmed cases. The data in _data.csv_ is discriminated not only by age group but also by sex. This figure has 3 modalities, 1) _Relative_ Modality, 2) _Nominal_ Modality and 3) _ObitRelative_ Modality.
 
 ![Age Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/AgePlots.png)
 
@@ -62,6 +66,10 @@ Similar to [Region Plots](##Relative-Modality-RP), we represent the previous plo
 
 This being said, from the graph we conclude that the age group more affected by covid19 are the oldest groups, as expected and confirmed by the news even though those groups are the ones that are not 100% reliable, and for the rest of the groups, thay all have similar percentages of confirmed cases.
 It's noticeable the discrepancy between the females and males with 80+ years old of about 5%.
+
+
+## Obit Relative Modality-SP
+Similar to [Region Plots](##Obit-Relative-Modality-RP), we plot the percentage of deaths of each group. We can see that most of the deaths are in the 80+ group, where the others are almost insignificant in comparison, which justifies the urgency in treating seniors first.
 
 
 # Symptoms Plots
