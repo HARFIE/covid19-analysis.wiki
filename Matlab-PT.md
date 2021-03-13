@@ -69,8 +69,6 @@ Tendo isto dito, do gráfico concluimos que o grupo etário mais afetado pelo Co
 É, no entanto, notável a discrepancia entre as mulheres e homens com 80+ anos de cerca de 5%.
 
 ## Obit Relative Modality-SP
-Similar to [Region Plots](##Obit-Relative-Modality-RP), we plot the percentage of deaths of each group. We can see that most of the deaths are in the 80+ group, where the others are almost insignificant in comparison, which justifies the urgency in treating seniors first.
-
 Semelhantemente á função [Region Plots](##Obit-Relative-Modality-RP), desenhámos um gráfico com a pecentagem de obitos dos casos confirmados confirmados de cada grupo. Conseguimos ver que a maior parte das mortes acontecem na faixa etária de pessoas com 80+ anos, justificando a urgencia em tratar as pessoas mais idosas.
 
 # Symptoms Plots
