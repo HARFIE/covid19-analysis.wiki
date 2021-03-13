@@ -79,3 +79,11 @@ Há bastantes pessoas que podem parecer um bocado hipocondriacas, no sentido que
 ![Symptoms Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/SymptomsPlots.png)
 
 Do gráfico parece que no primeiro mês de pandemia houve um bocado de confusão em relação aos sintomas, talvez porque a população não estava muito informada sobre a doença, ou os dados nao estavam a ser guardados com a frequencia ou seriedade que foram a partir de Abril de 2020 até Agosto de 2020. A partir de Agosta de 2020 não há dados na tabela referentes aos sintomas.
+
+
+# Funcionalidades Extra
+
+## limitX
+
+Esta função recebe como input um handle da figura, o Xmin e Xmax que queremos que a figura tenha como limites do eixo do X. Mantemos em mente que os graficos, no geral, tem o eixo dos X no formato de data, pelo que o Xmin e Xmax devem ser fornecidos como uma string nesse formato. 
+No ficheiro _matlab.m_ tem um vetor _figs_ que contém em cada posição um handle da figura, que pode ser usado como input para a função.
