@@ -47,7 +47,7 @@ Similar to [Region Plots](##Relative-Modality-RP), we thought that it probably t
 Accordingly to the graph is confirmed that the females are currently more infected with Covid-19, although it's not by far and we consider the difference insignificant.
 
 ## Obit Relative Modality-SP
-Similar to [Region Plots](##Obit-Relative-Modality-RP), we plot the obit percentage of the confirmed cases for both sexes, where in the begining the females had a higher relative mortality difference than males in comparison to the most recent difference.
+Similar to [Region Plots](##Obit-Relative-Modality-RP), we plot the obit percentage of the confirmed cases for each sex, where in the begining the females had a higher relative mortality difference than males in comparison to the most recent difference.
 Nonetheless the overall behaviour is the drop of the mortality.
 
 
