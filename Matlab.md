@@ -37,17 +37,17 @@ The Sex Plots are shown to check if either the males of females were catching mo
 ![Sex Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/SexPlots.png)
 
 ## Nominal Modality-SP
-Similar to [Region Plots](##Nominal-Modality-RP), it's shown on the left a plot representing the confirmed cases for male and female individuals along the time of the pandemic.
+Similar to [Region Plots](##Nominal-Modality-RP), it's shown on the top right a plot representing the confirmed cases for male and female individuals along the time of the pandemic.
 
 From this graph we conclude that the females are currently more infected with Covid-19.
 
 ## Relative Modality-SP
-Similar to [Region Plots](##Relative-Modality-RP), we thought that it probably there were different numbers of females and males, however we didn't know how significant was that difference, so a plot with the percentage of the confirmed cases per total individuals of each sex was generated on the right.
+Similar to [Region Plots](##Relative-Modality-RP), we thought that it probably there were different numbers of females and males, however we didn't know how significant was that difference, so a plot with the percentage of the confirmed cases per total individuals of each sex was generated on the top left.
 
 Accordingly to the graph is confirmed that the females are currently more infected with Covid-19, although it's not by far and we consider the difference insignificant.
 
 ## Obit Relative Modality-SP
-Similar to [Region Plots](##Obit-Relative-Modality-RP), we plot the obit percentage of the confirmed cases for each sex, where in the begining the females had a higher relative mortality difference than males in comparison to the most recent difference.
+Similar to [Region Plots](##Obit-Relative-Modality-RP), we plot the obit percentage of the confirmed cases for each sex, on the bottom left part of the figure, where in the begining the females had a higher relative mortality difference than males in comparison to the most recent difference.
 Nonetheless the overall behaviour is the drop of the mortality.
 
 
@@ -57,7 +57,7 @@ The Age Plots are shown to evaluate wich age group is more common to have confir
 ![Age Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/AgePlots.png)
 
 ## Nominal Modality-AP
-Similar to [Region Plots](##Nominal-Modality-RP), it's shown on the left a plot representing the confirmed cases for each age group and sex of the individuals along the time of the pandemic.
+Similar to [Region Plots](##Nominal-Modality-RP), it's shown on the top right a plot representing the confirmed cases for each age group and sex of the individuals along the time of the pandemic.
 
 We only show the highest 6 lines, and we can see that in this graph the group with the highest confirmed cases are the females between 40-49, followed by females between 50-59 and finnaly followed by females from to 20-29, and interestingly the males from 20-29 have closer confirmed cases to the females from the same age group, than the males from 80+ to the females from the same age group, that might be due to the different total number of people with 80+ between female and male, and the similarities between both sexes in younger age groups.
 
@@ -69,7 +69,7 @@ It's noticeable the discrepancy between the females and males with 80+ years old
 
 
 ## Obit Relative Modality-SP
-Similar to [Region Plots](##Obit-Relative-Modality-RP), we plot the percentage of deaths of each group. We can see that most of the deaths are in the 80+ group, where the others are almost insignificant in comparison, which justifies the urgency in treating seniors first.
+Similar to [Region Plots](##Obit-Relative-Modality-RP), we plot the percentage of deaths of each group, on the bottom left of the figure. We can see that most of the deaths are in the 80+ group, where the others are almost insignificant in comparison, which justifies the urgency in treating seniors first.
 
 
 # Symptoms Plots
