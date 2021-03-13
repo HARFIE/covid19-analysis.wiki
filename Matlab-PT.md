@@ -26,7 +26,7 @@ No novo gráfico conseguimos ver que a região de Lisboa, Veja e Tejo tem a maio
 ## Obit Relative Modality-RP
 
 Esta modalidade mostra a evolução da percentagem de mortes dos casos confirmados.
-A figura mostra que maior mortalidade relativa está presente na região do Alentejo e Centro, embora, das modalidades _Nominal_ e _Relative_, conseguimos ver que essas regiões tem poucos casos confirmados,  que nos diz que naquelas regiões há poucos casos mas os que há sao mais mortais. Pode ser preciso uma equipa médica maior nestas zonas para diminuir a mortalidade devido a Covid.
+A figura mostra que maior mortalidade relativa está presente na região do Alentejo e Centro, embora, das modalidades _Nominal_ e _Relative_, conseguimos ver que essas regiões tem poucos casos confirmados,  que nos diz que naquelas regiões há poucos casos mas os que há sao mais mortais, no entanto essa mortalidade relativa é bastante menor em comparação ao pico de mortalidade no norte á volta de Maio de 2020. No geral conseguimos ver que as linhas estão a descer ou a manter se em niveis bastante baixos.
 
 ## Cure Relative Modality-RP
 
@@ -47,6 +47,10 @@ Semelhantemente á função [Region Plots](##Relative-Modality-RP), pensamos que
 
 De acordo com o gráfico, mantém se a conclusão anterior que as mulheres estao atualmente mais infetadas com Covid-19, apesar da diferença entre os dois não ser significativa.
 
+## Obit Relative Modality-SP
+Semelhantemente á função [Region Plots](##Obit-Relative-Modality-RP), desenhámos um gráfico com a pecentagem de obitos dos casos confirmados confirmados de cada sexo. Onde no inicio havia uma maior diferença de mortalidade relativa entre mulheres e homens, e num ponto mais recente a diferença já é menor.
+Não obstante, o comportamento geral é a queda da mortalidade.
+
 # Age Plots
 
 Esta função visa a avaliar que faixa etária é mais comum ter mais casos confirmados. Os dados em _data.csv_ estão discriminados não só por grupo etário como também pelo sexo. A figura tem 2 modalidades: 1)_Relative_ e 2)_Nominal_.
@@ -63,6 +67,11 @@ Semelhantemente á função [Region Plots](##Relative-Modality-RP), representamo
 
 Tendo isto dito, do gráfico concluimos que o grupo etário mais afetado pelo Covid-19 são os grupos mais velhos, como esperado e confirmado pelas noticias mesmo sendo estes grupos os que não são 100% fiáveis. Quanto ao resto dos grupos, tem todos percentagens semelhantes de casos confirmados.
 É, no entanto, notável a discrepancia entre as mulheres e homens com 80+ anos de cerca de 5%.
+
+## Obit Relative Modality-SP
+Similar to [Region Plots](##Obit-Relative-Modality-RP), we plot the percentage of deaths of each group. We can see that most of the deaths are in the 80+ group, where the others are almost insignificant in comparison, which justifies the urgency in treating seniors first.
+
+Semelhantemente á função [Region Plots](##Obit-Relative-Modality-RP), desenhámos um gráfico com a pecentagem de obitos dos casos confirmados confirmados de cada grupo. Conseguimos ver que a maior parte das mortes acontecem na faixa etária de pessoas com 80+ anos, justificando a urgencia em tratar as pessoas mais idosas.
 
 # Symptoms Plots
 Há bastantes pessoas que podem parecer um bocado hipocondriacas, no sentido que qualquer sintoma os faz panicar. Visto que temos dados sobre os sintomas reportados por pacientes com Covid, decidimos analizar o quão preocupados devemos estar com cada um dos sintomas.
