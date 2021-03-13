@@ -78,3 +78,9 @@ There are a lot of people that might seem a little hypochondriac, in the sense t
 ![Symptoms Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/SymptomsPlots.png)
 
 From the graph, it seems that in the beggining of the pandemic there was a bit of confusion towards the symptoms, probably because the populations wasn't very informed about the desease, or the data wasn't being saved as often or as seriuously as it was since April 2020 till August 2020, from that point forward there are no data in the table regarding the sympthoms.
+
+# Extra Funcionalities
+
+## limitX
+This function receives as input a figure handle, the Xmin and Xmax we intend to have as X-axis limits. Keep in mind that the usual graphs have the X-axis in the datetime format, so the Xmin and Xmax input must be a string in format of datetime.
+In the _matlab.m_ file there is an array _figs_ which has a figure handle in each position, which can be used to pass the figure handle to the function.
