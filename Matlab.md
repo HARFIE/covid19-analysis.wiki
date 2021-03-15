@@ -21,7 +21,7 @@ The Relative modality was born due to the conclusions extracted from the Nominal
 
 As mentioned in [Home Page](Home#Data-Files) the population number in each region is obtained from census 2011.
 
-In the new graph we can now see that Lisboa Veja and Tejo region has higher percentage of cases than in the North Region.
+In the new graph we can now see that Lisboa and Vale do Tejo region has higher percentage of cases than in the North Region.
 
 ## Obit Relative Modality-RP
 This modality shows the percentage evolution of the deaths of confirmed covid pacients.
