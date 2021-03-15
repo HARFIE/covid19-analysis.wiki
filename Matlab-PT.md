@@ -21,7 +21,7 @@ Esta modalidade foi criada devido ás conclusões anteriores, apesar do norte te
 
 Como mencionado na [Página Inicial](Home-PT#Ficheiros-de-Dados) o numero da população em cada região é obtido a partir do census de 2011.
 
-No novo gráfico conseguimos ver que a região de Lisboa, Veja e Tejo tem a maior percentagem de casos confirmados, em vez de ser a região do norte.
+No novo gráfico conseguimos ver que a região de Lisboa e Vale do Tejo tem a maior percentagem de casos confirmados, em vez de ser a região do norte.
 
 ## Obit Relative Modality-RP
 
