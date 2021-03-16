@@ -9,7 +9,7 @@ Os seguintes ficheiros foram obtidos no dia 11/03/2021 de https://github.com/dss
 1. data_concelhos_14dias.csv **(brevemente)**
 1. data_concelhos_incidencia.csv **(brevemente)**
 1. data_concelhos_new.csv **(brevemente)**
-1. vacinas.csv **(brevemente)**
+1. vacinas.csv 
 
 *Nota - Se pretender analizar estes dados por conta própria, é recomendado consultar o link apresentado previamente pois contém informação detalhada sobre os valores das tabelas e sobre as suas colunas.
 
