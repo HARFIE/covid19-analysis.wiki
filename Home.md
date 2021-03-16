@@ -9,7 +9,7 @@ The following files were retrieved from https://github.com/dssg-pt/covid19pt-dat
 1. data_concelhos_14dias.csv **(coming soon)**
 1. data_concelhos_incidencia.csv **(coming soon)**
 1. data_concelhos_new.csv **(coming soon)**
-1. vacinas.csv **(coming soon)**
+1. vacinas.csv 
 
 *Note - If you intend to analyse this data by yourself please refeer to the github link above, as it has a detailed description of the table values and columns.
 
