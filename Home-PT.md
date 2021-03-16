@@ -25,13 +25,18 @@ Os seguintes ficheiros foram obtidos no dia 11/03/2021 de https://github.com/dss
 
 ## Matlab
 
-Os scripts de Matlab começam no ficheiro matlab.m, onde chama funções especificas para gerar as figuras desejadas.
-As funções atuais são:
+Os scripts de Matlab atualmente cobrem a análise dos ficheiros  _data.csv_ e _vacinas.csv_ .
+As as funções referentes ao ficheiro _data.csv_ atualmente disponiveis que geram figuras são as seguintes:
+
 1. Region Plots - Desenha o gráfico do numero de casos confirmados por região ao longo do tempo da pandemia. Mais informação [aqui](Matlab-PT#Region-Plots).
 1. Sex Plots - Desenha o gráfico do numero de casos confirmados por sexo ao longo do tempo da pandemia. Mais informação [aqui](Matlab-PT#Sex-Plots)
 1. Age Plots - Desenha o gráfico do numero de casos confirmados por faixa etária e idade ao longo do tempo da pandemia. Mais informação [aqui](Matlab-PT#Age-Plots)
 1. Sintoms Plots - Desenha o gráfico do numero de casos confirmados que reportaram um certo sintoma ao longo do tempo da pandemia. Mais informação [aqui](Matlab-PT#Symptoms-Plots)
+1. General Plots - Desenha o gráfico do numero de casos confirmados de um ponto de vista mais geral. Mais informação [aqui](Matlab-PT#General-Plots).
 
+As as funções referentes ao ficheiro _vacinas.csv_ atualmente disponiveis que geram figuras são as seguintes:
+
+1. Vaccine Plots - Desenha o grafico do número de vacinas administradas ao longo do tempo. Mais informação [aqui](Matlab-PT#VaccinePlots).
 
 ## Python 
 
