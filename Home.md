@@ -29,13 +29,13 @@ The matlab scrips currently cover the analysis of the _data.csv_ and _vacinas.cs
 The currently available functions that generate figures from the _data.csv_ file are the following:
 
 1. Region Plots - Plots the number covid confirmed cases per Region. More info [here](Matlab#Region-Plots).
-1. Sex Plots - Plots the number covid confirmed cases in each sex. More info [here](Matlab#Sex-Plots)
-1. Age Plots - Plots the number covid confirmed cases in each age decade and sex. More info [here](Matlab#Age-Plots)
-1. Symptoms Plots - Plots the number covid pacients that report a certain symptom. More info [here](Matlab#Symptoms-Plots)
+1. Sex Plots - Plots the number covid confirmed cases in each sex. More info [here](Matlab#Sex-Plots).
+1. Age Plots - Plots the number covid confirmed cases in each age decade and sex. More info [here](Matlab#Age-Plots).
+1. Symptoms Plots - Plots the number covid pacients that report a certain symptom. More info [here](Matlab#Symptoms-Plots).
 1. General Plots - Plots the number covid confirmed cases from a general view. More info [here](Matlab#General-Plots).
 
 The currently available functions that generate figures from the _vacinas.csv_ file are the following:
-1. Vaccine Plots - Plots the number of vaccines administeredalong the time. More info [here](Matlab#VaccinePlots)
+1. Vaccine Plots - Plots the number of vaccines administered along the time. More info [here](Matlab#VaccinePlots).
 
 ## Python 
 
