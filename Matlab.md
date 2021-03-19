@@ -6,7 +6,6 @@ Each of the functions receive as input a Table, a list of the column names of th
 
 It's recommended that for each function an unique figure number is given in order to not replace previous plots.
 
-
 # Region Plots
 The Region Plots have 4 plots in a square grid, where the first on the left represent the _Relative_ modality, the top right the _Nominal_, the bottom left the _ObitRelative_ and finnaly the bottom right the _CureRelative_.
 
@@ -78,6 +77,34 @@ There are a lot of people that might seem a little hypochondriac, in the sense t
 ![Symptoms Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/SymptomsPlots.png)
 
 From the graph, it seems that in the beggining of the pandemic there was a bit of confusion towards the symptoms, probably because the populations wasn't very informed about the desease, or the data wasn't being saved as often or as seriuously as it was since April 2020 till August 2020, from that point forward there are no data in the table regarding the sympthoms.
+
+# General Plots
+This Plots also have 4 modalities, 1) _Relative_ Modality, 2) _Nominal_ Modality, 3) Obit Modality and 4) Cured Modality. It represents the data regarding the total confirmed cases.
+
+![General Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/GeneralPlots.png)
+
+## Nominal Modality-GP
+Similar to [Region Plots](##Nominal-Modality-RP),on the top right we see the plot of the cured cases along the time of the pandemy.
+
+It can be concluded that the confirmed cases seems to be estagnating in the 800 K people, with the greatest rise from November to March, which either it means that the desease spread a lot, or more tests were being made, which would result in more confirmed cases without necessarilly having a lot more people infected.
+
+## Relative Modality-GP
+Similar to [Region Plots](##Relative-Modality-RP) we show on the top left the percentage of cured cases in relation to the total population, along the time of the pandemy.
+
+The conclusion from this plot remains equal to the latter one (here)[Nominal-Modality-GP].
+
+## Obit Relative Modality-GP
+Similar to [Region Plots](##Obit-Relative-Modality-RP), we plot the percentage of deaths of the confirmed cases along the time of the pandemy.
+
+Although in May of 2020 there's a maximum, when we compare it to the (Nominal Values Graph)[Nominal-Modality-GP], we notice that there are not a lot of people infected, but a high part of them died, on the otherside, in March  2021, there are a lot more people infected, there is a higher flat number of deaths from people infected, but less deaths in a percentage point of view.
+
+## Cure Relative Modality-GP
+Similar to [Region Plots](##Cure-Relative-Modality-RP), we plot the percentage of infected people cured along the time.
+
+From the plot we conclude that the we are gradually achieving higher percentage of cured cases.
+
+
+
 
 # Extra Funcionalities
 
