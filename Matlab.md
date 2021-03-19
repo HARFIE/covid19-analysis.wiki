@@ -116,6 +116,11 @@ Accordingly to the graph on June 9, 2022, 70% of the population will be with the
 
 We remind that this previsions are acquired from a linear extrapolation, which is not ideal for this case. Furthermore, currently the EU vaccine administrated is limited by the number of available vaccines, and for that reason it's very possible that somewhere in a near future, more vaccines will be available, wich will speed up the vaccination and probably achieve the group immunity earlier than predicted.
 
+# Active Plots
+This plots have 3 modalities, where on the top left, it shows the nominal values of the active cases, on the top right the daily active cases variation, and below the Nominal values of the active cases with a linear estimation to when will the Nominal values of active cases be zero.
+
+We remind, again, that the prevision is a linear extrapolation which is not ideal for this case as it has a lot of variations and a lot of variable on which the variations might depend on.
+
 
 # Extra Funcionalities
 
