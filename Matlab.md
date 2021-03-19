@@ -96,7 +96,7 @@ The conclusion from this plot remains equal to the latter one (here)[Nominal-Mod
 ## Obit Relative Modality-GP
 Similar to [Region Plots](##Obit-Relative-Modality-RP), we plot the percentage of deaths of the confirmed cases along the time of the pandemy.
 
-Although in May of 2020 there's a maximum, when we compare it to the (Nominal Values Graph)[Nominal-Modality-GP], we notice that there are not a lot of people infected, but a high part of them died, on the otherside, in March  2021, there are a lot more people infected, there is a higher flat number of deaths from people infected, but less deaths in a percentage point of view.
+Although in May of 2020 there's a maximum, when we compare it to the [Nominal Values Graph](Nominal-Modality-GP), we notice that there are not a lot of people infected, but a high part of them died, on the otherside, in March  2021, there are a lot more people infected, there is a higher flat number of deaths from people infected, but less deaths in a percentage point of view.
 
 ## Cure Relative Modality-GP
 Similar to [Region Plots](##Cure-Relative-Modality-RP), we plot the percentage of infected people cured along the time.
