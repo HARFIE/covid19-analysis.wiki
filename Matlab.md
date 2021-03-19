@@ -107,7 +107,7 @@ From the plot we conclude that the we are gradually achieving higher percentage 
 This Plots have two modalities, on the right, we have the Nominal values of the vaccines admininstred, and on the left we have the percentage of vaccines admininstred in relation to the total population, alongside with a linear prevision to estimate when the group immunity(70% of the population vaccinated) will be achieved.
 
 
-![Vaccines Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/Vaccines Plots.png)
+![Vaccines Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/VaccinesPlots.png)
 
 
 We call the attention to the the two previsions "doses1"- purple, and "doses2"-red, as the 'doses'is the sum of the first and second doses and it doesn't have a real meaning in the group immunity problem.
