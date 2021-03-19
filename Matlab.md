@@ -103,7 +103,18 @@ Similar to [Region Plots](##Cure-Relative-Modality-RP), we plot the percentage o
 
 From the plot we conclude that the we are gradually achieving higher percentage of cured cases.
 
+# Vaccines Plots 
+This Plots have two modalities, on the right, we have the Nominal values of the vaccines admininstred, and on the left we have the percentage of vaccines admininstred in relation to the total population, alongside with a linear prevision to estimate when the group immunity(70% of the population vaccinated) will be achieved.
 
+
+![Vaccines Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/Vaccines Plots.png)
+
+
+We call the attention to the the two previsions "doses1"- purple, and "doses2"-red, as the 'doses'is the sum of the first and second doses and it doesn't have a real meaning in the group immunity problem.
+
+Accordingly to the graph on June 9, 2022, 70% of the population will be with the first vaccine dose admininstered, where only on May 14, 2023, 70% of the population will receive the second dose.
+
+We remind that this previsions are acquired from a linear extrapolation, which is not ideal for this case. Furthermore, currently the EU vaccine administrated is limited by the number of available vaccines, and for that reason it's very possible that somewhere in a near future, more vaccines will be available, wich will speed up the vaccination and probably achieve the group immunity earlier than predicted.
 
 
 # Extra Funcionalities
