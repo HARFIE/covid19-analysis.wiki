@@ -91,7 +91,7 @@ It can be concluded that the confirmed cases seems to be estagnating in the 800 
 ## Relative Modality-GP
 Similar to [Region Plots](##Relative-Modality-RP) we show on the top left the percentage of cured cases in relation to the total population, along the time of the pandemy.
 
-The conclusion from this plot remains equal to the latter one (here)[Nominal-Modality-GP].
+The conclusion from this plot remains equal to the latter one [here](Nominal-Modality-GP).
 
 ## Obit Relative Modality-GP
 Similar to [Region Plots](##Obit-Relative-Modality-RP), we plot the percentage of deaths of the confirmed cases along the time of the pandemy.
