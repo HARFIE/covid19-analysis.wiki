@@ -22,15 +22,29 @@ The Standalone testing consisted in, for the first iteration give the dataset ba
 Due to the nature of the Standalone apprach, it's reasonable that the performance be worse than the usual dataset-based Test approach.
 
 ## Results
+
 Our first meaningfull results are presented in the image below, where on the right shows in gray the training set, with green the Test expected values, with red the usual dataset-based Test approach predicted values and with blue the Standalone approach predicted values. In the same colors but lighter, horizontal lines refering to each sets means are perfomed, which we conclude that the Standalone extrapolation, for a far away future converges to the mean, which is not a so worse method comparing with the linear extrapolation from the Matlab.
 
 On the left we show the Mean Squared Error(MSE) evolution along the days since started extrapolating(or predicting values in the test set time), for each of the Testing approaches and for the mean lines of the 'expected', 'Trained' and 'All' values. At the end of the extrapolating we show a bar plot denoting the final MSE for each group.
 The MSEs are calculated refering to the 'expected' values, in the green, gray and orange lines is calculated the MSE if the predicted values were repectively always the mean of  'expected', 'Trained' and 'All' values.
 
 In this tests we considered 3 variables, the **target shift** which configured the future distance of the target, the **N_Lag** which is the number of variables, besides the actual value, to use as input and the **LLAG** which configures the temporal distance between two input variables.
-In this test we used Target shift = 1 day, N_Lag = 7 variables and LLAG = 1 Day, in sum, we used the previous week to predict the next day values.
+In this test we used Target shift = 1 day, N_Lag = 7 variables and LLAG = 1 day, in sum, we used the previous week to predict the next day values.
 
 
 ![Extrapolation](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/Extrapolation(%20NLAG7_LLAG1).png)
+
+## Three Variable Test
+
+To further study the implications of the three variables in the final responde, we trained several machines with different input variables, with target shift varying between the 1 and 35, the N_Lag bwtween 1 and 35 and the LLAG between 1 and 5, resulting in 35*35*5  = 6125 models, where, due to the cuts in the dataset due to the different variables values, the cuts to the dataset size varied from 1+1*1  = 2 to 35 + 35*5= 210.
+From the results we rounded the resulted MSEs to 3 decimals, after dividing by 10^6 , and we showed the following histograms for the models which achieved the lowest MSE.
+We conclude that the LLAG and the Target shift didn't have much importance, opposingly to the N_LAG variable.
+
+Note: This histograms are performed by a built_in method of the pandas library in python, which is responsible for the x misplaced columns in the LLAG histogram, although the conclusion drawn from it is insensible to that misplacement.
+
+![MSE Histogram](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/Extrapolation(MSE_NLAG_LLAG_TLAG).png)
+
+
+
 
 
