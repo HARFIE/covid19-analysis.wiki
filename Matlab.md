@@ -74,7 +74,7 @@ Similar to [Region Plots](##Obit-Relative-Modality-RP), we plot the percentage o
 # Symptoms Plots
 There are a lot of people that might seem a little hypochondriac, in the sense that any symptom drives them crazy. Since we have the data of the sympthoms reported by Covid pacients, we decided to analyse how preocupied we must be with each of the symptoms.
 
-![Symptoms Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/SymptomsPlots.png)
+![Symptoms Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/SymptomPlots.png)
 
 From the graph, it seems that in the beggining of the pandemic there was a bit of confusion towards the symptoms, probably because the populations wasn't very informed about the desease, or the data wasn't being saved as often or as seriuously as it was since April 2020 till August 2020, from that point forward there are no data in the table regarding the sympthoms.
 
@@ -118,6 +118,8 @@ We remind that this previsions are acquired from a linear extrapolation, which i
 
 # Active Plots
 This plots have 3 modalities, where on the top left, it shows the nominal values of the active cases, on the top right the daily active cases variation, and below the Nominal values of the active cases with a linear estimation to when will the Nominal values of active cases be zero.
+
+![Active Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/ActivePlots.png)
 
 We remind, again, that the prevision is a linear extrapolation which is not ideal for this case as it has a lot of variations and a lot of variable on which the variations might depend on.
 
