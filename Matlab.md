@@ -104,24 +104,42 @@ Similar to [Region Plots](##Cure-Relative-Modality-RP), we plot the percentage o
 From the plot we conclude that the we are gradually achieving higher percentage of cured cases.
 
 # Vaccines Plots 
-This Plots have two modalities, on the right, we have the Nominal values of the vaccines admininstred, and on the left we have the percentage of vaccines admininstred in relation to the total population, alongside with a linear prevision to estimate when the group immunity(70% of the population vaccinated) will be achieved.
+This Plots have three modalities, on the top right, we have the Nominal values of the vaccines admininstred, and on the top left we have the percentage of vaccines admininstred in relation to the total population, alongside with a linear extrapolation to estimate when the group immunity(70% of the population vaccinated) will be achieved. On the bottom we have a plot wich compares several methods to achieve the linear extrapolation.
 
 
 ![Vaccines Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/VaccinesPlots.png)
 
 
-We call the attention to the the two previsions "doses1"- purple, and "doses2"-red, as the 'doses'is the sum of the first and second doses and it doesn't have a real meaning in the group immunity problem.
+We call the attention to the the two previsions "doses1"- purple and "doses2"-red, since the 'doses' data is the sum of the first and second doses and it doesn't have a real meaning in the group immunity problem.
 
-Accordingly to the graph on June 9, 2022, 70% of the population will be with the first vaccine dose admininstered, where only on May 14, 2023, 70% of the population will receive the second dose.
+Accordingly to the graph on July 9, 2021, 70% of the population will be with the first vaccine dose admininstered, where the date to the 70% of the population receive the second dose is not visible in the time spectrum of the image.
 
-We remind that this previsions are acquired from a linear extrapolation, which is not ideal for this case. Furthermore, currently the EU vaccine administrated is limited by the number of available vaccines, and for that reason it's very possible that somewhere in a near future, more vaccines will be available, wich will speed up the vaccination and probably achieve the group immunity earlier than predicted.
+
+We remind that this **previsions are acquired from a linear extrapolation**, which is **not ideal for this case**. Furthermore, currently the EU vaccination rate is limited by the number of available vaccines, and for that reason it's very possible that somewhere in a near future, more vaccines will be available, wich will speed up the vaccination and probably achieve the group immunity earlier than predicted.
+
+To further understand why the linear interpolation used is not the best we provide here a simple explanetion. As seen in the graph this operation gives us values for points ahead of our data, if we have a value T for today, and a value Y for yesterday, to compute the value FT(Future Tomorrow) for Tomorrow, first we need to acquire the gradient by dividing the difference of known values by the time difference of the known points:
+
+`Gradient = (T-Y) / (Today - Yesterday) ,  Today - Yesterday = 1 Day `
+
+Then to achieve the value FT for Tomorrow:
+
+'FT = T + Gradient * (Tomorrow-Today)'
+
+So basically we apply the line equation 'y = mx + b', where we achieve the gradient m form the last two points. For a line with big oscilations the gradient will also vary a lot, and for that reason this type of extrapolation is not very reliable.
+
+To tackle the high oscilations we can apply a low-pass filter, and a simple way to do that is to apply **Moving Averages**. We performed Moving Averages with a time window  of a Week, 2 Weeks, a Month, and then we applied the same linear extrapolation on those moving averages.
+
+Even with this methods we weren't pleased with the results and further work is provided in Python.
+
 
 # Active Plots
 This plots have 3 modalities, where on the top left, it shows the nominal values of the active cases, on the top right the daily active cases variation, and below the Nominal values of the active cases with a linear estimation to when will the Nominal values of active cases be zero.
 
 ![Active Plots](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/ActivePlots.png)
 
-We remind, again, that the prevision is a linear extrapolation which is not ideal for this case as it has a lot of variations and a lot of variable on which the variations might depend on.
+We remind, again, that the prevision is a linear extrapolation which is not ideal for this case as it has a lot of variations and a lot of variables on which the variations might depend on. 
+
+With the conclusions drawn from [Vaccines Plots](##Vaccines Plots) regarding the extrapolation, we will focus the extrapolation in Python.
 
 
 # Extra Funcionalities
