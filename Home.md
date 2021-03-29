@@ -10,6 +10,7 @@ The following files were retrieved from https://github.com/dssg-pt/covid19pt-dat
 1. data_concelhos_incidencia.csv **(coming soon)**
 1. data_concelhos_new.csv **(coming soon)**
 1. vacinas.csv 
+1.vacinas_detailed.csv **(coming soon)**
 
 *Note - If you intend to analyse this data by yourself please refeer to the github link above, as it has a detailed description of the table values and columns.
 
@@ -39,8 +40,9 @@ The currently available functions that generate figures from the _vacinas.csv_ f
 
 ## Python 
 
-The python scripts were the first scripts made in this project, but since we wanted to developed our matlab skills, we are currently focusing on the Matlab modality, however we intend to later continue this modality.
-The code is built towards a plot of the covid confirmed numbers per region with the X-axis represented in the date format.
+The python scripts were the first scripts made in this project, but since we wanted to developed our matlab skills, we started focusing on the Matlab modality until we wanted to apply an extrapolation technique which the ones we were using in Matlab wasn't satisfiable enough, due to that we started developing a Machine Learning model to perform extrapolation.
+More details about the extrapolation model implementation can be found [here](Python).
+
 
 
 
