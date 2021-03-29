@@ -61,6 +61,14 @@ In the picture below we can see that the different responses of the Standalone a
 We con denote that with the increase o the N_LAGS variable not only the variations along the blue line appear, but the the length of the lines start to decrease. We can also estimate that the lowest MSE is present between 50 and 60 value for N_LAGS variable.
 
 
+## Conclusions
 
+1. As expected further we go in the extrapolation less reliable the extrapolation becomes. 
+1. Our training set is almost the data regarding the year 2020, and the test set is nearly only the data regarding the year 2021, and the awareness and reliability of the data is greater in the year 2021, so one could make the extreme conclusion that the model is being trained on 'bad data' to predict 'good data' which is not how ML models work.
+1. Furthermore, when extrapolating we need to have in mind that if something heappens in the past doesn't mean it will heappen the same way in the future, although we can try to estimate it.
+1. Right now the vaccination rate, which controls in a certain way the daily increase of active cases, is limited by the availability of vaccines, and we know that that limitation will be lifted with the time, but "the model doesn't know that".
+1. With more data we have more training data and with it more accurate the model should be.
+1. In the future might be needed to ignore some initial data due to the differences in behaviour from the beggining to now, many variable changed and we might not be comparing the same things, it's as if we had a farm and we were planting carrots, after a few months we switched from carrots to potatoes, we change the soiled, the luminosity conditions and the fertilizer used but we kept the record of how many vegetable we harvest every day from the farm, and we trained a model to predict how many vegetables will be harvested the next day. We trained it with data when carrots were planted, and now we want to test it comparing with data relative to the potatoes and all the new changes incorporated.
+1. More variables might be usefull to add as input, such as obits per day or month of the year(since in the winter the covid seems to be "stronger").
 
 
