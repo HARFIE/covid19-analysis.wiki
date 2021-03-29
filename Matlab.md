@@ -129,7 +129,7 @@ So basically we apply the line equation 'y = mx + b', where we achieve the gradi
 
 To tackle the high oscilations we can apply a low-pass filter, and a simple way to do that is to apply **Moving Averages**. We performed Moving Averages with a time window  of a Week, 2 Weeks, a Month, and then we applied the same linear extrapolation on those moving averages.
 
-Even with this methods we weren't pleased with the results and further work is provided in Python.
+Even with this methods we weren't pleased with the results and further work is provided in [Python](Python).
 
 
 # Active Plots
@@ -139,7 +139,7 @@ This plots have 3 modalities, where on the top left, it shows the nominal values
 
 We remind, again, that the prevision is a linear extrapolation which is not ideal for this case as it has a lot of variations and a lot of variables on which the variations might depend on. 
 
-With the conclusions drawn from [Vaccines Plots](##Vaccines Plots) regarding the extrapolation, we will focus the extrapolation in Python.
+With the conclusions drawn from [Vaccines Plots](##Vaccines Plots) regarding the extrapolation, we will focus the extrapolation in [Python](Python).
 
 
 # Extra Funcionalities
