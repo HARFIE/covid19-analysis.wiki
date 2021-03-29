@@ -44,6 +44,22 @@ Note: This histograms are performed by a built_in method of the pandas library i
 
 ![MSE Histogram](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/Extrapolation(MSE_NLAG_LLAG_TLAG).png)
 
+To solidify our conclusions we performed another type of vizualization in form of a 3D scatter plot with different marker sizes and colors.The Z-axis denotes the MSE of the predicted values, the X-axis the N_Lags variable, and the Y-axis the LLAG variable, where the target shift variable is encoded in the marker size and color, the lower the target shift bigger and more red the marker is, where if the target shift is bigger, the marker will became smaller and more green.
+We can si that for the same N_Lag every LLAG achieves the same MSE, and the same goes for the target shift as every marker seems to be a circle with a red countour, in reality thay are markers placed on top of each other resulting in those type of markers.
+
+![MSE Scatter](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/NLAGSxLLAGxTLAG.png)
+
+## Final tests (incomplete)
+
+Concluding that the LLAG and Target shift were irrelevant we attributed the values of 1 day for each since it also gives a friendly interpretation.
+with those variables fixed we wanted to see the actual differences in the plots with the increase of the N_Lags.
+
+In the picture below we can see that the different responses of the Standalone approach (Blue lines) and compare it with it's expected values(Green Lines). On the beggining of the lines there's present bars representing the MSE for each N_LAGS test, **the bars don't represent he actual MSE values** since they are scaled down so that the lines variations are still visible, but the comparisons between MSE bars are still valid, meaning that if a bar e lower than other, the real MSE will also be lower.
+
+![3D NLAGS Plot](https://github.com/HARFIE/covid19-analysis/blob/main/Figs/NlagsxDaysxDACI.png)
+
+We con denote that with the increase o the N_LAGS variable not only the variations along the blue line appear, but the the length of the lines start to decrease. We can also estimate that the lowest MSE is present between 50 and 60 value for N_LAGS variable.
+
 
 
 
